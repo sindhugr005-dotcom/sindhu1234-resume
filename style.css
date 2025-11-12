@@ -1,0 +1,70 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f4f9f9;
+  color: #222;
+}
+
+.site-header {
+  background-color: #6b5d93;
+  color: rgb(241, 239, 238);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #00b4d8;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #bfe150;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h1, h2 {
+  color: #fdfcfc;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background-color: #17638d;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: #74a125;
+}
+
+.resume section {
+  background: rgb(191, 226, 64);
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0077b6;
+  color: white;
+  margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 10px;
+  }
+}
